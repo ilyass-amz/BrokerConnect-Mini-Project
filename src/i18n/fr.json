@@ -1,0 +1,204 @@
+{
+  "common": {
+    "login": "Se connecter",
+    "logout": "Déconnexion",
+    "welcome": "Bienvenue",
+    "email": "Adresse E-mail",
+    "password": "Mot de passe",
+    "search": "Rechercher dossiers, documents...",
+    "dashboard": "Tableau de bord",
+    "cases": "Dossiers",
+    "users": "Utilisateurs",
+    "messages": "Messages",
+    "settings": "Paramètres",
+    "language": "Langue",
+    "admin": "Administration",
+    "regional_office": "Bureau Régional",
+    "open": "OUVRIR"
+  },
+  "login": {
+    "title": "Connexion",
+    "subtitle": "Entrez vos identifiants pour ouvrir votre espace.",
+    "demo_accounts": "Comptes de Démo",
+    "features": {
+      "cases": "Gestion et suivi des flux assurance & banque.",
+      "messages": "Flux HDN et communications sécurisées.",
+      "documents": "Audit, stockage et traçabilité complète."
+    }
+  },
+  "dashboard": {
+    "title": "Tableau de Bord",
+    "welcome_msg": "Bienvenue, {{name}}. Voici un aperçu de vos activités.",
+    "filter": "Filtrer",
+    "view_all": "Voir tous les dossiers",
+    "total_cases": "Total Dossiers",
+    "total_cases_subtitle": "Cumulés sur la plateforme",
+    "approved": "Approuvés",
+    "approved_subtitle": "Dossiers finalisés",
+    "pending": "En Cours",
+    "pending_subtitle": "En attente de réponse",
+    "drafts": "Brouillons",
+    "drafts_subtitle": "Dossiers non envoyés",
+    "activity_volume": "Volume d'Activité",
+    "last_7_days": "Derniers 7 jours",
+    "vs_prev_week": "+12% vs sem. précédente",
+    "status_distribution": "Répartition Statuts",
+    "by_case_status": "Par état de dossier",
+    "recent_activity": "Dossiers Récents",
+    "recent_activity_subtitle": "Les 5 derniers dossiers créés ou mis à jour.",
+    "view_all_link": "Voir tout",
+    "table": {
+      "id_client": "ID / Client",
+      "product": "Produit",
+      "status": "Statut",
+      "date": "Date",
+      "actions": "Actions"
+    }
+  },
+  "cases": {
+    "title": "Dossiers",
+    "subtitle": "Gérez et suivez vos demandes d'assurance.",
+    "new_case": "Nouveau Dossier",
+    "search_placeholder": "Rechercher par nom ou ID...",
+    "all_statuses": "Tous les Statuts",
+    "table": {
+      "id": "ID Dossier",
+      "customer": "Client",
+      "product": "Produit",
+      "status": "Statut",
+      "created": "Créé",
+      "action": "Action"
+    },
+    "no_results": {
+      "title": "Aucun dossier trouvé",
+      "subtitle": "Essayez d'ajuster vos filtres ou termes de recherche."
+    }
+  },
+  "users": {
+    "title": "Gestion des Utilisateurs",
+    "subtitle": "Contrôlez les accès et les rôles sur toute la plateforme.",
+    "add_user": "Ajouter un Utilisateur",
+    "search_placeholder": "Rechercher par nom, email ou entreprise...",
+    "all_roles": "Tous les Rôles",
+    "table": {
+      "name": "Nom & Identité",
+      "role": "Rôle",
+      "company": "Entreprise",
+      "status": "Statut",
+      "actions": "Actions"
+    },
+    "status": {
+      "active": "Actif",
+      "inactive": "Inactif"
+    },
+    "roles": {
+      "admin": "Admin",
+      "broker": "Courtier",
+      "insurer": "Assureur"
+    },
+    "modal": {
+      "edit": "Modifier l'Utilisateur",
+      "add": "Ajouter un Nouvel Utilisateur",
+      "full_name": "Nom Complet",
+      "email": "Adresse E-mail",
+      "role": "Rôle",
+      "company": "Entreprise",
+      "password": "Mot de passe",
+      "password_help": "Nouveau mot de passe (laisser vide pour conserver l'actuel)",
+      "password_placeholder": "Entrez le mot de passe",
+      "cancel": "Annuler",
+      "save": "Enregistrer les modifications"
+    }
+  },
+  "messages": {
+    "title": "Communications",
+    "subtitle": "Supervisez tous les messages et documents des dossiers.",
+    "search_placeholder": "Rechercher des {{type}} par ID de dossier, nom ou contenu...",
+    "tabs": {
+      "messages": "Messages",
+      "documents": "Documents"
+    },
+    "no_messages": "Aucun message trouvé",
+    "no_documents": "Aucun document trouvé",
+    "search_help": "Essayez d'ajuster vos termes de recherche."
+  },
+  "settings": {
+    "title": "Paramètres du Compte",
+    "subtitle": "Gérez votre profil personnel et vos préférences de sécurité.",
+    "full_name": "Nom Complet",
+    "email": "Adresse E-mail",
+    "company": "Nom de l'Entreprise",
+    "password": "Nouveau Mot de Passe",
+    "password_placeholder": "Laisser vide pour conserver l'actuel",
+    "save_success": "Paramètres enregistrés avec succès !",
+    "save_btn": "Enregistrer les modifications",
+    "company_notice": "Seuls les administrateurs peuvent modifier les affiliations d'entreprise."
+  },
+  "case_detail": {
+    "back": "Retour à la liste",
+    "approve": "Approuver",
+    "reject": "Rejeter",
+    "submit": "Soumettre le Dossier",
+    "audit_trail": {
+      "title": "Historique & Audit"
+    },
+    "tabs": {
+      "details": "Détails",
+      "messages": "Messages",
+      "documents": "Documents",
+      "json": "Aperçu HDN"
+    },
+    "fields": {
+      "email": "Email Client",
+      "company": "Entreprise Assignée",
+      "created": "Date de Création",
+      "updated": "Dernière Mise à Jour",
+      "description": "Description",
+      "no_description": "Aucune description fournie pour ce dossier."
+    },
+    "messages": {
+      "placeholder": "Tapez votre message ici...",
+      "no_messages": "Aucun message pour ce dossier pour le moment.",
+      "admin_view_only": "Mode lecture seule pour les administrateurs"
+    },
+    "json": {
+      "copy": "Copier le JSON",
+      "copied": "Copié"
+    },
+    "documents": {
+      "title": "Historique & Documents",
+      "no_docs": "Aucun document téléchargé pour le moment."
+    },
+    "workflow": {
+      "title": "Statut du Flux",
+      "steps": {
+        "draft": "Brouillon",
+        "sent": "Envoyé",
+        "review": "En Révision",
+        "decision": "Décision Finale"
+      }
+    },
+    "support": {
+      "title": "Besoin d'aide ?",
+      "text": "Contactez notre assistance pour tout problème technique concernant ce dossier.",
+      "button": "Ouvrir un Ticket"
+    }
+  },
+  "data": {
+    "statuses": {
+      "Draft": "Brouillon",
+      "Sent": "Envoyé",
+      "In Review": "En Révision",
+      "More Info Needed": "Compléments requis",
+      "Approved": "Approuvé",
+      "Rejected": "Rejeté"
+    },
+    "products": {
+      "Home Insurance": "Assurance Habitation",
+      "Auto Insurance": "Assurance Automobile",
+      "Life Insurance": "Assurance Vie",
+      "Health Insurance": "Assurance Santé",
+      "Business Liability": "RC Professionnelle"
+    }
+  }
+}

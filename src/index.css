@@ -1,0 +1,146 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --primary-blue: #79A3CC;
+  --primary-dark: #0D2A3D;
+  --accent-orange: #F49221;
+  --deep-brown: #4d261a;
+}
+
+body {
+  margin: 0;
+  font-family: 'Inter', system-ui, -apple-system, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  background-color: #f8fafc;
+  color: #0f172a;
+  transition: background-color 0.3s, color 0.3s;
+}
+
+/* Dark Mode Overrides */
+html.dark body {
+  background-color: #0f172a;
+  color: #f8fafc;
+}
+
+html.dark .bg-white { background-color: #1e293b; }
+html.dark .bg-white\/90 { background-color: rgba(30, 41, 59, 0.9); }
+html.dark .bg-white\/50 { background-color: rgba(30, 41, 59, 0.5); }
+html.dark .bg-white\/10 { background-color: rgba(30, 41, 59, 0.1); }
+html.dark .bg-slate-50 { background-color: #0f172a; }
+html.dark .bg-slate-50\/50 { background-color: rgba(15, 23, 42, 0.5); }
+html.dark .bg-slate-100 { background-color: #334155; }
+html.dark .bg-slate-100\/50 { background-color: rgba(51, 65, 85, 0.5); }
+html.dark .bg-slate-900 { background-color: #0f172a; }
+
+html.dark .text-slate-900 { color: #f8fafc; }
+html.dark .text-slate-800 { color: #f1f5f9; }
+html.dark .text-slate-700 { color: #e2e8f0; }
+html.dark .text-slate-600 { color: #cbd5e1; }
+html.dark .text-slate-500 { color: #94a3b8; }
+html.dark .text-slate-400 { color: #64748b; }
+html.dark .text-slate-300 { color: #475569; }
+
+html.dark .border-slate-50 { border-color: #1e293b; }
+html.dark .border-slate-100 { border-color: #334155; }
+html.dark .border-slate-100\/50 { border-color: rgba(51, 65, 85, 0.5); }
+html.dark .border-slate-200 { border-color: #475569; }
+html.dark .border-slate-200\/50 { border-color: rgba(71, 85, 105, 0.5); }
+html.dark .border-white\/20 { border-color: rgba(255, 255, 255, 0.05); }
+
+html.dark .divide-slate-50 > :not([hidden]) ~ :not([hidden]) { border-color: #1e293b; }
+
+html.dark .login-card {
+  box-shadow: 0 0 50px rgba(255, 255, 255, 0.07), inset 0 0 20px rgba(255, 255, 255, 0.05);
+  border-color: rgba(255, 255, 255, 0.2);
+}
+
+html.dark .hover\:bg-slate-50:hover { background-color: #334155; }
+html.dark .hover\:bg-slate-100:hover { background-color: #475569; }
+html.dark .hover\:text-slate-600:hover { color: #f8fafc; }
+html.dark .group-hover\:text-slate-900:hover { color: #ffffff; }
+
+@layer components {
+  .glass {
+    @apply bg-white/10 backdrop-blur-md border border-white/10;
+  }
+  
+  .sidebar-item {
+    @apply flex items-center gap-3 px-4 py-3 rounded-xl transition-all duration-200 text-slate-500 hover:text-primary-500 hover:bg-primary-50;
+  }
+
+  .sidebar-item-active {
+    @apply sidebar-item bg-primary-50 text-primary-500 font-medium;
+  }
+}
+
+/* Atmospheric Background */
+.app-bg {
+  background: linear-gradient(135deg, #f8fafc 0%, #e2e8f0 100%);
+  position: relative;
+  overflow: hidden;
+  transition: background 0.3s;
+}
+
+html.dark .app-bg {
+  background: linear-gradient(135deg, #0f172a 0%, #1e293b 100%);
+}
+
+html.dark .app-bg::before {
+  mix-blend-mode: screen;
+  opacity: 0.15;
+}
+
+.app-bg::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background-image: url('/login-bg.png');
+  background-size: 70%;
+  background-repeat: no-repeat;
+  background-position: center;
+  opacity: 0.9;
+  mix-blend-mode: multiply;
+}
+
+.ripple-effect {
+  position: absolute;
+  border-radius: 50%;
+  background: radial-gradient(circle, rgba(121, 163, 204, 0.15) 0%, transparent 70%);
+  animation: rippleAnimation 15s infinite ease-in-out;
+  pointer-events: none;
+}
+
+.logo-glow {
+  position: absolute;
+  width: 250%;
+  height: 250%;
+  background: radial-gradient(circle, rgba(121, 163, 204, 0.3) 0%, transparent 70%);
+  top: -75%;
+  left: -75%;
+  z-index: -1;
+  filter: blur(40px);
+}
+
+@keyframes rippleAnimation {
+  0%, 100% { transform: scale(1) translate(0, 0); opacity: 0.1; }
+  50% { transform: scale(1.5) translate(30px, -30px); opacity: 0.3; }
+}
+
+@keyframes fadeInScale {
+  from {
+    opacity: 0;
+    transform: scale(0.95);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}

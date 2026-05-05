@@ -1,0 +1,4 @@
+/* Empty or minimal styles for App level if needed */
+.app-container {
+  min-height: 100vh;
+}

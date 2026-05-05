@@ -1,0 +1,204 @@
+{
+  "common": {
+    "login": "Sign In",
+    "logout": "Logout",
+    "welcome": "Welcome",
+    "email": "Email Address",
+    "password": "Password",
+    "search": "Search cases, documents...",
+    "dashboard": "Dashboard",
+    "cases": "Cases",
+    "users": "Users",
+    "messages": "Messages",
+    "settings": "Settings",
+    "language": "Language",
+    "admin": "Administration",
+    "regional_office": "Regional Office",
+    "open": "OPEN"
+  },
+  "login": {
+    "title": "Login",
+    "subtitle": "Enter your credentials to access your space.",
+    "demo_accounts": "Demo Accounts",
+    "features": {
+      "cases": "Management and tracking of insurance & banking flows.",
+      "messages": "HDN flows and secure communications.",
+      "documents": "Audit, storage and full traceability."
+    }
+  },
+  "dashboard": {
+    "title": "Dashboard",
+    "welcome_msg": "Welcome, {{name}}. Here is an overview of your activities.",
+    "filter": "Filter",
+    "view_all": "View all cases",
+    "total_cases": "Total Cases",
+    "total_cases_subtitle": "Cumulative on the platform",
+    "approved": "Approved",
+    "approved_subtitle": "Finalized cases",
+    "pending": "In Progress",
+    "pending_subtitle": "Pending response",
+    "drafts": "Drafts",
+    "drafts_subtitle": "Unsent cases",
+    "activity_volume": "Activity Volume",
+    "last_7_days": "Last 7 days",
+    "vs_prev_week": "+12% vs previous week",
+    "status_distribution": "Status Distribution",
+    "by_case_status": "By case status",
+    "recent_activity": "Recent Cases",
+    "recent_activity_subtitle": "The last 5 cases created or updated.",
+    "view_all_link": "View all",
+    "table": {
+      "id_client": "ID / Customer",
+      "product": "Product",
+      "status": "Status",
+      "date": "Date",
+      "actions": "Actions"
+    }
+  },
+  "cases": {
+    "title": "Cases",
+    "subtitle": "Manage and track your insurance applications.",
+    "new_case": "New Case",
+    "search_placeholder": "Search by name or case ID...",
+    "all_statuses": "All Statuses",
+    "table": {
+      "id": "Case ID",
+      "customer": "Customer",
+      "product": "Product",
+      "status": "Status",
+      "created": "Created",
+      "action": "Action"
+    },
+    "no_results": {
+      "title": "No cases found",
+      "subtitle": "Try adjusting your filters or search terms."
+    }
+  },
+  "users": {
+    "title": "User Management",
+    "subtitle": "Control access and roles across the platform.",
+    "add_user": "Add User",
+    "search_placeholder": "Search by name, email or company...",
+    "all_roles": "All Roles",
+    "table": {
+      "name": "Name & Identity",
+      "role": "Role",
+      "company": "Company",
+      "status": "Status",
+      "actions": "Actions"
+    },
+    "status": {
+      "active": "Active",
+      "inactive": "Inactive"
+    },
+    "roles": {
+      "admin": "Admin",
+      "broker": "Broker",
+      "insurer": "Insurer"
+    },
+    "modal": {
+      "edit": "Edit User",
+      "add": "Add New User",
+      "full_name": "Full Name",
+      "email": "Email Address",
+      "role": "Role",
+      "company": "Company",
+      "password": "Password",
+      "password_help": "New Password (leave blank to keep current)",
+      "password_placeholder": "Enter password",
+      "cancel": "Cancel",
+      "save": "Save Changes"
+    }
+  },
+  "messages": {
+    "title": "Communications",
+    "subtitle": "Supervise all messages and documents across cases.",
+    "search_placeholder": "Search {{type}} by case ID, name, or content...",
+    "tabs": {
+      "messages": "Messages",
+      "documents": "Documents"
+    },
+    "no_messages": "No messages found",
+    "no_documents": "No documents found",
+    "search_help": "Try adjusting your search terms."
+  },
+  "settings": {
+    "title": "Account Settings",
+    "subtitle": "Manage your personal profile and security preferences.",
+    "full_name": "Full Name",
+    "email": "Email Address",
+    "company": "Company Name",
+    "password": "New Password",
+    "password_placeholder": "Leave blank to keep current",
+    "save_success": "Settings saved successfully!",
+    "save_btn": "Save Changes",
+    "company_notice": "Only administrators can modify company affiliations."
+  },
+  "case_detail": {
+    "back": "Back to list",
+    "approve": "Approve",
+    "reject": "Reject",
+    "submit": "Submit Case",
+    "audit_trail": {
+      "title": "History & Audit Trail"
+    },
+    "tabs": {
+      "details": "Details",
+      "messages": "Messages",
+      "documents": "Documents",
+      "json": "HDN Preview"
+    },
+    "fields": {
+      "email": "Customer Email",
+      "company": "Assigned Company",
+      "created": "Creation Date",
+      "updated": "Last Update",
+      "description": "Description",
+      "no_description": "No description provided for this case."
+    },
+    "messages": {
+      "placeholder": "Type your message here...",
+      "no_messages": "No messages for this case yet.",
+      "admin_view_only": "Read-only mode for administrators"
+    },
+    "json": {
+      "copy": "Copy JSON",
+      "copied": "Copied"
+    },
+    "documents": {
+      "title": "History & Documents",
+      "no_docs": "No documents uploaded yet."
+    },
+    "workflow": {
+      "title": "Workflow Status",
+      "steps": {
+        "draft": "Draft",
+        "sent": "Sent",
+        "review": "In Review",
+        "decision": "Final Decision"
+      }
+    },
+    "support": {
+      "title": "Need Support?",
+      "text": "Contact our helpdesk for any technical issues regarding this case.",
+      "button": "Open Ticket"
+    }
+  },
+  "data": {
+    "statuses": {
+      "Draft": "Draft",
+      "Sent": "Sent",
+      "In Review": "In Review",
+      "More Info Needed": "More Info Needed",
+      "Approved": "Approved",
+      "Rejected": "Rejected"
+    },
+    "products": {
+      "Home Insurance": "Home Insurance",
+      "Auto Insurance": "Auto Insurance",
+      "Life Insurance": "Life Insurance",
+      "Health Insurance": "Health Insurance",
+      "Business Liability": "Business Liability"
+    }
+  }
+}
